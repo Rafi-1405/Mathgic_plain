@@ -1,0 +1,13 @@
+# Local tooling, caches, and dependencies
+node_modules/
+.netlify/
+.ztw/
+graphify-out/
+.tmp_smoke/
+.vscode/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

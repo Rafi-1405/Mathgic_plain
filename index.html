@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Materi &amp; Latihan Trigonometri SMA</title>
+    <link rel="stylesheet" href="src/css/study.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <h1>Materi &amp; Latihan Trigonometri SMA</h1>
+          <p class="subtitle">Modul Pembelajaran Mandiri · Kelas X, XI, XII &amp; Evaluasi Campuran</p>
+        </div>
+        <form id="pid-form" class="pid-bar" autocomplete="off">
+          <label for="pid-input">Kode Peserta</label>
+          <input
+            id="pid-input"
+            type="text"
+            maxlength="16"
+            placeholder="Contoh: C01"
+            aria-label="Kode Peserta"
+          />
+          <button type="submit" class="btn btn-secondary">Simpan</button>
+          <button type="button" id="sync-btn" class="btn btn-ghost" title="Kirim catatan aktivitas sesi ini">
+            Kirim Log
+          </button>
+        </form>
+      </div>
+      <div class="status-strip">
+        <div class="status-inner">
+          <span id="status-pid">Peserta: -</span>
+          <span id="status-count">Soal dikerjakan sesi ini: 0</span>
+          <span id="status-sync">Status log: Siap</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="page-layout">
+      <nav class="module-nav" aria-label="Daftar Modul Kurikulum">
+        <div class="nav-heading">Kurikulum Trigonometri</div>
+        <div id="module-list" class="module-list"></div>
+      </nav>
+
+      <main class="study-main" id="study-main">
+        <section class="module-header" id="module-header"></section>
+
+        <div class="section-tabs" role="tablist" aria-label="Bagian Pembelajaran">
+          <button
+            type="button"
+            role="tab"
+            class="tab-btn active"
+            data-tab="material"
+            aria-selected="true"
+          >
+            1. Materi &amp; Rumus
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="tab-btn"
+            data-tab="concept"
+            aria-selected="false"
+          >
+            2. Uji Konsep Dasar
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="tab-btn"
+            data-tab="practice"
+            aria-selected="false"
+          >
+            3. Latihan Soal
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="tab-btn"
+            data-tab="mistakes"
+            aria-selected="false"
+          >
+            4. Catatan Kesalahan (<span id="mistake-count">0</span>)
+          </button>
+        </div>
+
+        <section id="panel-material" class="tab-panel active"></section>
+        <section id="panel-concept" class="tab-panel" hidden></section>
+        <section id="panel-practice" class="tab-panel" hidden></section>
+        <section id="panel-mistakes" class="tab-panel" hidden></section>
+      </main>
+    </div>
+
+    <script src="src/js/core/prng.js"></script>
+    <script src="src/js/core/math_engine.js"></script>
+    <script src="src/js/core/event_log.js"></script>
+    <script src="src/js/core/telemetry.js"></script>
+    <script src="src/js/ui/study_app.js"></script>
+  </body>
+</html>
